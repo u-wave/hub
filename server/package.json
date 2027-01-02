@@ -10,7 +10,7 @@
     "node": ">= 24"
   },
   "dependencies": {
-    "@fastify/ajv-compiler": "^4.0.8",
+    "@fastify/ajv-compiler": "^5.0.0",
     "@fastify/cors": "^11.4.3",
     "@fastify/helmet": "^13.2.0",
     "@fastify/rate-limit": "^11.3.0",
